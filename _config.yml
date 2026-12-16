@@ -42,12 +42,12 @@ disqus: false #mydisqus
 # medium: kijung.yoon
 # vimeo: myvimeo
 email: kiyoon@hanyang.ac.kr
-github: https://niai-lab.github.io/GraphML-JC/ #niai-lab
+# github: https://niai-lab.github.io/GraphML-JC/ #niai-lab
 # google: citations?user=YH7_rOEAAAAJ&hl=en
 
 authors:
     kijung:
-        name: KiJung Yoon
+        name: Kijung Yoon
         bio: temp
         external-image: false
         picture: assets/images/profile.jpg
