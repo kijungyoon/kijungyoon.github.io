@@ -12,6 +12,7 @@ layout: page
 <li>Graph-based Machine Learning</li>
 <li>Deep Generative Models</li>
 <li>Learning and Inference</li>
+<li>Introduction to Brain-inspired Computing (2027 Spring)</li>
 </ul>
 
 <h3>Service</h3>
